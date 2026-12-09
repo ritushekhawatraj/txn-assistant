@@ -1,6 +1,7 @@
 """Rule-based merchant categoriser.
 
-Pipeline: raw bank string -> normalise -> longest-phrase rule match ->
+Pipeline: This is pipeline for 
+  raw bank string -> normalise -> longest-phrase rule match ->
   * definite rule  -> category
   * ambiguous rule -> candidate list (assistant must ask the user)
   * no rule        -> unknown (assistant must ask the user)
