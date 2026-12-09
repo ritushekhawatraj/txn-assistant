@@ -1,0 +1,22 @@
+{"rules": [
+ {"match": "BIGBASKET", "category": "Groceries"}, {"match": "DMART", "category": "Groceries"},
+ {"match": "RELIANCE FRESH", "category": "Groceries"},
+ {"match": "SWIGGY", "category": "Dining"}, {"match": "ZOMATO", "category": "Dining"},
+ {"match": "STARBUCKS", "category": "Dining"}, {"match": "DOMINOS", "category": "Dining"},
+ {"match": "UBER EATS", "category": "Dining"}, {"match": "CAFE COFFEE DAY", "category": "Dining"},
+ {"match": "OLA", "category": "Transport"}, {"match": "UBER TRIP", "category": "Transport"},
+ {"match": "METRO", "category": "Transport"}, {"match": "INDIAN OIL", "category": "Transport"},
+ {"match": "AIRTEL", "category": "Utilities"}, {"match": "JIO", "category": "Utilities"},
+ {"match": "ELECTRICITY", "category": "Utilities"},
+ {"match": "NETFLIX", "category": "Entertainment"}, {"match": "SPOTIFY", "category": "Entertainment"},
+ {"match": "BOOKMYSHOW", "category": "Entertainment"}, {"match": "PVR", "category": "Entertainment"},
+ {"match": "MYNTRA", "category": "Shopping"}, {"match": "FLIPKART", "category": "Shopping"},
+ {"match": "IKEA", "category": "Shopping"},
+ {"match": "APOLLO PHARMACY", "category": "Health"}, {"match": "PRACTO", "category": "Health"},
+ {"match": "RENT PAYMENT", "category": "Rent"},
+ {"match": "INDIGO", "category": "Travel"}, {"match": "IRCTC", "category": "Travel"},
+ {"match": "AMAZON", "candidates": ["Shopping", "Groceries", "Entertainment"]},
+ {"match": "UBER", "candidates": ["Transport", "Dining"]},
+ {"match": "PAYTM", "candidates": ["Utilities", "Shopping", "Dining", "Transport"]},
+ {"match": "APPLE COM", "candidates": ["Entertainment", "Utilities"]}
+]}
