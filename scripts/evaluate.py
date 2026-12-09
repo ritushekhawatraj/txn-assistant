@@ -1,4 +1,4 @@
-"""Metrics: auto-coverage, auto-precision, final accuracy after clarification, NLU intent accuracy."""
+"""Metrics: This file covers auto-coverage, auto-precision, final accuracy after clarification, NLU intent accuracy."""
 import os, sys, json
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from collections import Counter

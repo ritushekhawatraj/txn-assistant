@@ -1,4 +1,4 @@
-"""Functional tests. Run: pytest -v"""
+"""To cover Functional tests. Run: pytest -v"""
 import pytest
 from txn_assistant import Assistant
 from txn_assistant.categorizer import normalize, RuleBook

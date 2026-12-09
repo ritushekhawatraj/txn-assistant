@@ -1,4 +1,4 @@
-"""Category vocabulary and natural-language synonyms."""
+"""Category vocabulary and natural-language synonyms Details file"""
 import re
 
 CATEGORIES = ["Groceries", "Dining", "Transport", "Utilities", "Entertainment",
