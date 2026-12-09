@@ -1,0 +1,318 @@
+======================================================================
+UC1 - Automatic categorization, clarification and summary
+======================================================================
+BOT: Hi! I loaded 40 synthetic transactions and categorized 29 of them automatically. 11 need your input.
+
+'AMAZON' is ambiguous - 3 transaction(s), Rs 4,697.00 (e.g. #5 on 2026-10-05, Rs 2,499.00).
+Which category? 1) Shopping  2) Groceries  3) Entertainment
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 3 'AMAZON' transaction(s) -> Shopping. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 10,543.00 -> Rs 5,846.00; Shopping: Rs 5,449.00 -> Rs 10,146.00
+
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: groceries
+BOT: Got it - 2 'SQ KRISHNA ENTERPRISES' transaction(s) -> Groceries. I'll remember this merchant.
+Updated totals (all months): Groceries: Rs 7,706.50 -> Rs 10,406.50; Pending: Rs 5,846.00 -> Rs 3,146.00
+
+'UBER' is ambiguous - 1 transaction(s), Rs 198.00 (e.g. #12 on 2026-10-12, Rs 198.00).
+Which category? 1) Transport  2) Dining
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 1 'UBER' transaction(s) -> Transport. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 3,146.00 -> Rs 2,948.00; Transport: Rs 2,596.00 -> Rs 2,794.00
+
+'PAYTM' is ambiguous - 2 transaction(s), Rs 850.00 (e.g. #15 on 2026-10-15, Rs 500.00).
+Which category? 1) Utilities  2) Shopping  3) Dining  4) Transport
+Reply with a number or name, or 'skip'.
+
+YOU: utilities
+BOT: Got it - 2 'PAYTM' transaction(s) -> Utilities. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 2,948.00 -> Rs 2,098.00; Utilities: Rs 2,178.00 -> Rs 3,028.00
+
+I don't recognise 'UPI RAHUL SHARMA' - 1 transaction(s), Rs 1,500.00 (e.g. #18 on 2026-10-20, Rs 1,500.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: dining
+BOT: Got it - 1 'UPI RAHUL SHARMA' transaction(s) -> Dining. I'll remember this merchant.
+Updated totals (all months): Dining: Rs 3,573.00 -> Rs 5,073.00; Pending: Rs 2,098.00 -> Rs 598.00
+
+'APPLE COM' is ambiguous - 2 transaction(s), Rs 598.00 (e.g. #21 on 2026-10-28, Rs 299.00).
+Which category? 1) Entertainment  2) Utilities
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 2 'APPLE COM' transaction(s) -> Entertainment. I'll remember this merchant.
+Updated totals (all months): Entertainment: Rs 1,528.00 -> Rs 2,126.00; Pending: Rs 598.00 -> Rs 0.00
+
+All transactions are now categorized. Try 'summary' or 'how much did I spend on dining?'
+
+YOU: summary october
+BOT: Spending summary - October 2026
+Rent              Rs 22,000.00   50.1%
+Shopping           Rs 6,697.00   15.3%
+Groceries          Rs 5,401.25   12.3%
+Dining             Rs 3,149.00    7.2%
+Transport          Rs 2,510.00    5.7%
+Entertainment      Rs 1,708.00    3.9%
+Utilities          Rs 1,679.00    3.8%
+Health               Rs 742.00    1.7%
+TOTAL             Rs 43,886.25
+Income: Rs 85,000.00
+
+======================================================================
+UC2 - Ambiguous merchant clarification (numeric answer)
+======================================================================
+BOT: Hi! I loaded 40 synthetic transactions and categorized 29 of them automatically. 11 need your input.
+
+'AMAZON' is ambiguous - 3 transaction(s), Rs 4,697.00 (e.g. #5 on 2026-10-05, Rs 2,499.00).
+Which category? 1) Shopping  2) Groceries  3) Entertainment
+Reply with a number or name, or 'skip'.
+
+YOU: 2
+BOT: Got it - 3 'AMAZON' transaction(s) -> Groceries. I'll remember this merchant.
+Updated totals (all months): Groceries: Rs 7,706.50 -> Rs 12,403.50; Pending: Rs 10,543.00 -> Rs 5,846.00
+
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+======================================================================
+UC3 - Unknown merchant, invalid answer, free-text answer
+======================================================================
+BOT: Hi! I loaded 40 synthetic transactions and categorized 29 of them automatically. 11 need your input.
+
+'AMAZON' is ambiguous - 3 transaction(s), Rs 4,697.00 (e.g. #5 on 2026-10-05, Rs 2,499.00).
+Which category? 1) Shopping  2) Groceries  3) Entertainment
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 3 'AMAZON' transaction(s) -> Shopping. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 10,543.00 -> Rs 5,846.00; Shopping: Rs 5,449.00 -> Rs 10,146.00
+
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: no idea mate
+BOT: I couldn't match 'no idea mate' to a category.
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: it's groceries
+BOT: Got it - 2 'SQ KRISHNA ENTERPRISES' transaction(s) -> Groceries. I'll remember this merchant.
+Updated totals (all months): Groceries: Rs 7,706.50 -> Rs 10,406.50; Pending: Rs 5,846.00 -> Rs 3,146.00
+
+'UBER' is ambiguous - 1 transaction(s), Rs 198.00 (e.g. #12 on 2026-10-12, Rs 198.00).
+Which category? 1) Transport  2) Dining
+Reply with a number or name, or 'skip'.
+
+======================================================================
+UC4 - User correction and 'that one' reference
+======================================================================
+BOT: Hi! I loaded 40 synthetic transactions and categorized 29 of them automatically. 11 need your input.
+
+'AMAZON' is ambiguous - 3 transaction(s), Rs 4,697.00 (e.g. #5 on 2026-10-05, Rs 2,499.00).
+Which category? 1) Shopping  2) Groceries  3) Entertainment
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 3 'AMAZON' transaction(s) -> Shopping. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 10,543.00 -> Rs 5,846.00; Shopping: Rs 5,449.00 -> Rs 10,146.00
+
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: groceries
+BOT: Got it - 2 'SQ KRISHNA ENTERPRISES' transaction(s) -> Groceries. I'll remember this merchant.
+Updated totals (all months): Groceries: Rs 7,706.50 -> Rs 10,406.50; Pending: Rs 5,846.00 -> Rs 3,146.00
+
+'UBER' is ambiguous - 1 transaction(s), Rs 198.00 (e.g. #12 on 2026-10-12, Rs 198.00).
+Which category? 1) Transport  2) Dining
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 1 'UBER' transaction(s) -> Transport. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 3,146.00 -> Rs 2,948.00; Transport: Rs 2,596.00 -> Rs 2,794.00
+
+'PAYTM' is ambiguous - 2 transaction(s), Rs 850.00 (e.g. #15 on 2026-10-15, Rs 500.00).
+Which category? 1) Utilities  2) Shopping  3) Dining  4) Transport
+Reply with a number or name, or 'skip'.
+
+YOU: utilities
+BOT: Got it - 2 'PAYTM' transaction(s) -> Utilities. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 2,948.00 -> Rs 2,098.00; Utilities: Rs 2,178.00 -> Rs 3,028.00
+
+I don't recognise 'UPI RAHUL SHARMA' - 1 transaction(s), Rs 1,500.00 (e.g. #18 on 2026-10-20, Rs 1,500.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: dining
+BOT: Got it - 1 'UPI RAHUL SHARMA' transaction(s) -> Dining. I'll remember this merchant.
+Updated totals (all months): Dining: Rs 3,573.00 -> Rs 5,073.00; Pending: Rs 2,098.00 -> Rs 598.00
+
+'APPLE COM' is ambiguous - 2 transaction(s), Rs 598.00 (e.g. #21 on 2026-10-28, Rs 299.00).
+Which category? 1) Entertainment  2) Utilities
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 2 'APPLE COM' transaction(s) -> Entertainment. I'll remember this merchant.
+Updated totals (all months): Entertainment: Rs 1,528.00 -> Rs 2,126.00; Pending: Rs 598.00 -> Rs 0.00
+
+All transactions are now categorized. Try 'summary' or 'how much did I spend on dining?'
+
+YOU: show shopping transactions
+BOT: #5   2026-10-05  AMAZON PAY 7741               Rs 2,499.00  Shopping
+#14  2026-10-14  AMAZON RETAIL 3382              Rs 899.00  Shopping
+#17  2026-10-18  MYNTRA DESIGNS                Rs 3,299.00  Shopping
+#26  2026-11-05  AMAZON PAY 8851               Rs 1,299.00  Shopping
+#37  2026-11-24  FLIPKART 7731                 Rs 2,150.00  Shopping
+
+YOU: txn 17 should be Dining
+BOT: Done - #17 (MYNTRA DESIGNS, Rs 3,299.00) moved from Shopping to Dining.
+Updated totals (all months): Dining: Rs 5,073.00 -> Rs 8,372.00; Shopping: Rs 10,146.00 -> Rs 6,847.00
+
+YOU: actually that should be Shopping
+BOT: Done - #17 (MYNTRA DESIGNS, Rs 3,299.00) moved from Dining to Shopping.
+Updated totals (all months): Dining: Rs 8,372.00 -> Rs 5,073.00; Shopping: Rs 6,847.00 -> Rs 10,146.00
+
+======================================================================
+UC5 - Context carry-over across queries
+======================================================================
+BOT: Hi! I loaded 40 synthetic transactions and categorized 29 of them automatically. 11 need your input.
+
+'AMAZON' is ambiguous - 3 transaction(s), Rs 4,697.00 (e.g. #5 on 2026-10-05, Rs 2,499.00).
+Which category? 1) Shopping  2) Groceries  3) Entertainment
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 3 'AMAZON' transaction(s) -> Shopping. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 10,543.00 -> Rs 5,846.00; Shopping: Rs 5,449.00 -> Rs 10,146.00
+
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: groceries
+BOT: Got it - 2 'SQ KRISHNA ENTERPRISES' transaction(s) -> Groceries. I'll remember this merchant.
+Updated totals (all months): Groceries: Rs 7,706.50 -> Rs 10,406.50; Pending: Rs 5,846.00 -> Rs 3,146.00
+
+'UBER' is ambiguous - 1 transaction(s), Rs 198.00 (e.g. #12 on 2026-10-12, Rs 198.00).
+Which category? 1) Transport  2) Dining
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 1 'UBER' transaction(s) -> Transport. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 3,146.00 -> Rs 2,948.00; Transport: Rs 2,596.00 -> Rs 2,794.00
+
+'PAYTM' is ambiguous - 2 transaction(s), Rs 850.00 (e.g. #15 on 2026-10-15, Rs 500.00).
+Which category? 1) Utilities  2) Shopping  3) Dining  4) Transport
+Reply with a number or name, or 'skip'.
+
+YOU: utilities
+BOT: Got it - 2 'PAYTM' transaction(s) -> Utilities. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 2,948.00 -> Rs 2,098.00; Utilities: Rs 2,178.00 -> Rs 3,028.00
+
+I don't recognise 'UPI RAHUL SHARMA' - 1 transaction(s), Rs 1,500.00 (e.g. #18 on 2026-10-20, Rs 1,500.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: dining
+BOT: Got it - 1 'UPI RAHUL SHARMA' transaction(s) -> Dining. I'll remember this merchant.
+Updated totals (all months): Dining: Rs 3,573.00 -> Rs 5,073.00; Pending: Rs 2,098.00 -> Rs 598.00
+
+'APPLE COM' is ambiguous - 2 transaction(s), Rs 598.00 (e.g. #21 on 2026-10-28, Rs 299.00).
+Which category? 1) Entertainment  2) Utilities
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 2 'APPLE COM' transaction(s) -> Entertainment. I'll remember this merchant.
+Updated totals (all months): Entertainment: Rs 1,528.00 -> Rs 2,126.00; Pending: Rs 598.00 -> Rs 0.00
+
+All transactions are now categorized. Try 'summary' or 'how much did I spend on dining?'
+
+YOU: how much did I spend on dining in October?
+BOT: You spent Rs 3,149.00 on Dining in October 2026 across 4 transaction(s).
+
+YOU: what about November?
+BOT: You spent Rs 1,924.00 on Dining in November 2026 across 4 transaction(s).
+
+YOU: and groceries?
+BOT: You spent Rs 5,005.25 on Groceries in November 2026 across 3 transaction(s).
+
+YOU: how much in March?
+BOT: I have no transactions for March. Available months: October 2026, November 2026.
+
+======================================================================
+UC6 - Bulk correction, ambiguity guard, undo
+======================================================================
+BOT: Hi! I loaded 40 synthetic transactions and categorized 29 of them automatically. 11 need your input.
+
+'AMAZON' is ambiguous - 3 transaction(s), Rs 4,697.00 (e.g. #5 on 2026-10-05, Rs 2,499.00).
+Which category? 1) Shopping  2) Groceries  3) Entertainment
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 3 'AMAZON' transaction(s) -> Shopping. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 10,543.00 -> Rs 5,846.00; Shopping: Rs 5,449.00 -> Rs 10,146.00
+
+I don't recognise 'SQ KRISHNA ENTERPRISES' - 2 transaction(s), Rs 2,700.00 (e.g. #10 on 2026-10-10, Rs 1,350.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: groceries
+BOT: Got it - 2 'SQ KRISHNA ENTERPRISES' transaction(s) -> Groceries. I'll remember this merchant.
+Updated totals (all months): Groceries: Rs 7,706.50 -> Rs 10,406.50; Pending: Rs 5,846.00 -> Rs 3,146.00
+
+'UBER' is ambiguous - 1 transaction(s), Rs 198.00 (e.g. #12 on 2026-10-12, Rs 198.00).
+Which category? 1) Transport  2) Dining
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 1 'UBER' transaction(s) -> Transport. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 3,146.00 -> Rs 2,948.00; Transport: Rs 2,596.00 -> Rs 2,794.00
+
+'PAYTM' is ambiguous - 2 transaction(s), Rs 850.00 (e.g. #15 on 2026-10-15, Rs 500.00).
+Which category? 1) Utilities  2) Shopping  3) Dining  4) Transport
+Reply with a number or name, or 'skip'.
+
+YOU: utilities
+BOT: Got it - 2 'PAYTM' transaction(s) -> Utilities. I'll remember this merchant.
+Updated totals (all months): Pending: Rs 2,948.00 -> Rs 2,098.00; Utilities: Rs 2,178.00 -> Rs 3,028.00
+
+I don't recognise 'UPI RAHUL SHARMA' - 1 transaction(s), Rs 1,500.00 (e.g. #18 on 2026-10-20, Rs 1,500.00).
+Which category? 1) Groceries  2) Dining  3) Transport  4) Utilities  5) Entertainment  6) Shopping  7) Health  8) Rent  9) Travel
+Reply with a number or name, or 'skip'.
+
+YOU: dining
+BOT: Got it - 1 'UPI RAHUL SHARMA' transaction(s) -> Dining. I'll remember this merchant.
+Updated totals (all months): Dining: Rs 3,573.00 -> Rs 5,073.00; Pending: Rs 2,098.00 -> Rs 598.00
+
+'APPLE COM' is ambiguous - 2 transaction(s), Rs 598.00 (e.g. #21 on 2026-10-28, Rs 299.00).
+Which category? 1) Entertainment  2) Utilities
+Reply with a number or name, or 'skip'.
+
+YOU: 1
+BOT: Got it - 2 'APPLE COM' transaction(s) -> Entertainment. I'll remember this merchant.
+Updated totals (all months): Entertainment: Rs 1,528.00 -> Rs 2,126.00; Pending: Rs 598.00 -> Rs 0.00
+
+All transactions are now categorized. Try 'summary' or 'how much did I spend on dining?'
+
+YOU: change all uber to dining
+BOT: 'uber' matches 3 merchants: UBER, UBER EATS, UBER TRIP. Please name one of them more specifically.
+
+YOU: change all uber eats to shopping
+BOT: Done - all 1 'UBER EATS' transactions are now Shopping.
+Updated totals (all months): Dining: Rs 5,073.00 -> Rs 4,652.00; Shopping: Rs 10,146.00 -> Rs 10,567.00
+
+YOU: undo
+BOT: Undid the last change.
+Updated totals (all months): Dining: Rs 4,652.00 -> Rs 5,073.00; Shopping: Rs 10,567.00 -> Rs 10,146.00

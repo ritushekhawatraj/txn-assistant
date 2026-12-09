@@ -1,0 +1,9 @@
+{
+ "debit_txns": 37,
+ "auto_coverage": 0.703,
+ "auto_precision": 1.0,
+ "clarification_turns": 6,
+ "final_accuracy_after_clarification": 1.0,
+ "nlu_intent_accuracy": 1.0,
+ "nlu_failures": []
+}
