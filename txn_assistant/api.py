@@ -1,4 +1,4 @@
-"""Minimal HTTP API. POST /chat {"session":"s1","message":"..."}"""
+"""Minimal HTTP API. POST /chat {"session":"s1","message":"..."} commiting changes to local branch"""
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from .dialogue import Assistant
