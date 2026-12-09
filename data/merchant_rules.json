@@ -19,4 +19,5 @@
  {"match": "UBER", "candidates": ["Transport", "Dining"]},
  {"match": "PAYTM", "candidates": ["Utilities", "Shopping", "Dining", "Transport"]},
  {"match": "APPLE COM", "candidates": ["Entertainment", "Utilities"]}
-]}
+]
+}

@@ -1,4 +1,4 @@
-"""Category vocabulary and natural-language synonyms."""
+"""Category vocabulary and natural-language synonyms details"""
 import re
 
 CATEGORIES = ["Groceries", "Dining", "Transport", "Utilities", "Entertainment",
@@ -17,7 +17,7 @@ SYNONYMS = {
 
 
 def find_category(text):
-    """Return the canonical category mentioned in text (longest phrase wins) or None."""
+    """Thi sfunction Returns the canonical category mentioned in text (longest phrase wins) or None."""
     low = text.lower()
     vocab = {c.lower(): c for c in CATEGORIES}
     vocab.update(SYNONYMS)
