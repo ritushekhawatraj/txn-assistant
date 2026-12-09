@@ -1,4 +1,4 @@
-"""Command-line interface. Run: python -m txn_assistant.cli"""
+"""Command-line interface. Run: python -m txn_assistant.cli these comments are for checkin to branch"""
 import argparse, sys
 from .dialogue import Assistant
 
