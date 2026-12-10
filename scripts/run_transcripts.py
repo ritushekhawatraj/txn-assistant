@@ -1,4 +1,4 @@
-"""Replays the five use-case conversations and writes docs/transcripts.txt"""
+"""Replays the five use-case conversations and writes docs/transcripts.txt to check in"""
 import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from txn_assistant import Assistant
