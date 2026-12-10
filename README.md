@@ -21,7 +21,7 @@ python -m pytest -v                              # 17 functional tests
 ```
 API example: `curl -X POST localhost:8000/chat -d '{"session":"a","message":"summary"}'`
 
-## Example conversation
+## Example conversation for transaction categorization assistant
 ```
 BOT: 'AMAZON' is ambiguous - 3 transaction(s)... 1) Shopping 2) Groceries 3) Entertainment
 YOU: 1
