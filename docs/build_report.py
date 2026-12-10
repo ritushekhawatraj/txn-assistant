@@ -36,7 +36,7 @@ doc = SimpleDocTemplate("/mnt/user-data/outputs/Assignment1_Report_Group16.pdf",
 W = A4[0] - 3.6*cm
 s = []
 
-# ---- Cover
+# ---- Cover for Transaction categorization report
 s += [Spacer(1, 2*cm), P("Conversational AI (S1-26_AIMLCZG521)", ParagraphStyle("x", parent=B, fontSize=11, alignment=1)),
       P("<b>Assignment 1 - Phase I Technical Report</b>", ParagraphStyle("t", parent=B, fontSize=20, leading=26, alignment=1, spaceBefore=10)),
       P("<b>Group 16 - Transaction Categorization Assistant</b>", ParagraphStyle("t2", parent=B, fontSize=14, alignment=1, spaceBefore=6)), Spacer(1, 1*cm),
