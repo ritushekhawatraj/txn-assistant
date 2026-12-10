@@ -10,7 +10,7 @@ def arrow(ax, a, b, text="", dashed=False):
     ax.annotate("", xy=b, xytext=a, arrowprops=dict(arrowstyle="->", lw=1.3, color="#333", ls="--" if dashed else "-"))
     if text: ax.text((a[0]+b[0])/2, (a[1]+b[1])/2 + 0.12, text, fontsize=7, ha="center", color="#444")
 
-# Figure 1 - component architecture
+# Figure 1 - component architecture diagram for Transaction categorization assistant
 fig, ax = plt.subplots(figsize=(10, 5.6)); ax.set_xlim(0, 10); ax.set_ylim(0, 5.6); ax.axis("off")
 box(ax, 0.2, 2.4, 1.4, 0.8, "User\n(chat)", "#fff3bf", "#e67700")
 box(ax, 2.0, 2.4, 1.6, 0.8, "Interface\ncli.py / api.py\n(Member 4)", "#d3f9d8", "#2b8a3e")
